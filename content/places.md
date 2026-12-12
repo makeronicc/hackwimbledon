@@ -23,6 +23,8 @@ If you're looking for a nerdy day out, the UK has some fantastic museums dedicat
     Created by Sam Battle (Look Mum No Computer), this museum focuses on experimental and "obsolete" electronic technology, synthesizers, and more.
 *   **[Retro Computer Museum](http://www.retrocomputermuseum.co.uk/)** - Leicester\
     A "living archive" where almost everything is playable.
+*   **[Derby Computer Museum](https://www.derbycomputermuseum.co.uk/)** - Derby\
+    A volunteer-run charity with around 60 hands-on machines from the 70s, 80s and 90s, spread over six themed rooms.
 *   **[North West Computer Museum](https://www.nwcomputermuseum.org.uk/)** - Leigh, Greater Manchester\
     A newer museum with over 200 exhibits from early mainframes to modern AI.
 *   **[The National Videogame Museum](https://thenvm.org/)** - Sheffield\
