@@ -6,7 +6,7 @@ summary: "tinkerer"
 
 ## Who?
 
-Andy is a regular member of HackWimbledon.
+Andy is co-organiser of HackWimbledon and likes making art with robot drawing machines.
 
 ## Projects
 
@@ -16,6 +16,7 @@ Andy is a regular member of HackWimbledon.
 *   Proxmox Homelab
 *   Home Assistant stuff
 *   Meshtastic
+*   MicroPython
 
 ### Connect
 

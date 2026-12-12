@@ -411,6 +411,19 @@
     ]
   },
   {
+    "name": "Embedded World 2027",
+    "start_date": "2027-03-16",
+    "end_date": "2027-03-18",
+    "location": "Nuremberg, Germany",
+    "url": "https://www.embedded-world.de/en",
+    "description": "The largest embedded and electronics conference",
+    "tags": [
+      "electronics",
+      "embedded-systems",
+      "germany"
+    ]
+  },
+  {
     "name": "Open Hackspace Day 2027",
     "start_date": "2027-03-27",
     "end_date": "2027-03-27",
@@ -420,6 +433,19 @@
     "tags": [
       "hackspace",
       "maker",
+      "community"
+    ]
+  },
+  {
+    "name": "Barcamp Leigh 2027",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-11",
+    "location": "Leigh Hackspace, Leigh",
+    "url": "https://barcampleigh.co.uk/",
+    "description": "Unconference on Saturday (free, talks on any topic) with ticketed workshops on Sunday. Unconference tickets released in January.",
+    "tags": [
+      "unconference",
+      "hackspace",
       "community"
     ]
   },
@@ -434,6 +460,19 @@
       "creative-coding",
       "music",
       "sheffield"
+    ]
+  },
+  {
+    "name": "Open Hardware Summit 2027",
+    "start_date": "2027-05-07",
+    "end_date": "2027-05-08",
+    "location": "Barcelona, Spain",
+    "url": "https://2027.oshwa.org/",
+    "description": "Conference for the open hardware community, attracting international attendees.",
+    "tags": [
+      "open-hardware",
+      "conference",
+      "international"
     ]
   },
   {

@@ -6,7 +6,7 @@ summary: "He does the Home Assisting"
 
 ## Who?
 
-Bazza is...
+Bazza is co-organiser of HackWimbledon and a Home Assistant guru.
 
 ## What?
 

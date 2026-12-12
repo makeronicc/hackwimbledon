@@ -1,4 +1,8 @@
 {{ $featured_image := partials.Include "func/GetFeaturedImage.html" . }}
+{{/* Posts without their own image get the site-wide header image, like the home page */}}
+{{ if not $featured_image }}
+  {{ with .Site.Params.featured_image }}{{ $featured_image = (strings.Trim . "/") | absURL }}{{ end }}
+{{ end }}
 {{ if $featured_image }}
   {{ $featured_image_class := .Params.featured_image_class | compare.Default "cover bg-center" }}
   {{ $cover_dimming_class := .Params.cover_dimming_class | compare.Default "bg-black-60" }}
