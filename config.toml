@@ -48,7 +48,8 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   background_color_class = "bg-black"
-  featured_image = "/img/hwback2.jpg"
+  header_section_class = "tc-l pt0 pb1 ph1-ns"
+  featured_image_class = "cover bg-center" # same crop as single pages, which default to bg-center
   site_logo = "/img/hw-2026-logo-new-512.png"
   show_reading_time = false
   body_classes= "dosis bg-near-white"
@@ -89,6 +90,9 @@ disableKinds = ["taxonomy", "term"]
 [params.ananke]
   custom_css = ["css/custom.css"]
   show_recent_posts = true
+
+[params.ananke.header]
+  content = ["sitetitle"]
 
 [params.ananke.social.follow]
 networks = [

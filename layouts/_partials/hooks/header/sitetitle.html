@@ -1,0 +1,32 @@
+{{- /*
+  Header component: the HackWimbledon title logo and the site description.
+
+  Both variants use identical spacing, so the header height and image crop match
+  across pages. The `site` variant (home and list pages) renders an `h1` with the h-card
+  microformat markup. The `page` variant (single pages) renders a `div`,
+  because the article itself contains the `h1`.
+*/ -}}
+{{- $site := .page.Site -}}
+{{- if compare.Eq .variant "page" }}
+<div class="f2 f-subheadline-l fw2 white-80 mb0 lh-title mt0">
+  <img src="/img/hwlogo2025sitetitle-white.svg" alt="{{ $site.Title }}" height="100">
+</div>
+{{ with $site.Params.description }}
+<div class="fw1 f5 f3-l white-80 measure-wide-l center mt0 mb3 p-note">
+  {{ . }}
+</div>
+{{ end }}
+{{- else }}
+<div class="h-card">
+  <h1 class="f2 f-subheadline-l fw2 white-80 mb0 lh-title mt0">
+    <a href="{{ $site.Home.Permalink }}" class="u-url u-uid" style="display:none">{{ $site.Title }}</a>
+    <span class="p-name" style="display:none">{{ $site.Title }}</span>
+    <img src="/img/hwlogo2025sitetitle-white.svg" alt="{{ $site.Title }}" height="100" class="u-photo">
+  </h1>
+  {{ with $site.Params.description }}
+  <h2 class="fw1 f5 f3-l white-80 measure-wide-l center mt0 mb3 p-note">
+    {{ . }}
+  </h2>
+  {{ end }}
+</div>
+{{- end }}

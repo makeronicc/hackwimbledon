@@ -1,5 +1,9 @@
 ---
 title: HackWimbledon
+# Header image for the home page and, by cascade, every page that does not set its own
+featured_image: /img/hwback2.jpg
+cascade:
+  featured_image: /img/hwback2.jpg
 ---
 
 Welcome!
