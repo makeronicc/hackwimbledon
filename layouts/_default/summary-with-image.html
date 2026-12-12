@@ -1,4 +1,8 @@
 {{ $featured_image := partials.Include "func/GetFeaturedImage.html" . }}
+{{/* Posts without their own image inherit the site header image via cascade; don't repeat it as a thumbnail */}}
+{{ with site.Home.Params.featured_image }}
+  {{ if compare.Eq $featured_image ((strings.Trim . "/") | absURL) }}{{ $featured_image = "" }}{{ end }}
+{{ end }}
 <article class="h-entry bb b--black-10">
   <div class="db pv4 ph3 ph0-l dark-gray no-underline">
     <div class="flex-column flex-row-ns flex">

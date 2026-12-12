@@ -1,13 +1,13 @@
 ---
 title: "Micro displays & building connections"
 date: 2026-02-15
-featured_image: "images/IMG_8396.JPG"
+featured_image: "images/IMG_8396.avif"
 draft: false
 author: andy
 tags:
 - hackwimbledon
 images:
- - "images/IMG_8396.JPG"
+ - "images/IMG_8396.avif"
 
 ---
 
@@ -15,7 +15,7 @@ A small meetup this week, in more ways than one! [Andy](https://andypiper.me) ha
 
 So - most of this week's meetup was mirrored via Wifi to a teeny, tiny, display sitting over on the wall, underneath the big screen where we had the A/V setup for remote participants...If this was impractical, you weren't trying hard enough to see it...
 
-![A tiny ESP32 remote display](images/IMG_8394.JPG)
+![A tiny ESP32 remote display](images/IMG_8394.avif)
 
 Apart from that, we also worked on some tweaks to the branding, which is now more consistent across the site and socials. Neil and Barry are off to [the Raspberry Pi birthday event at CamJam](https://www.eventbrite.co.uk/e/cambridge-raspberry-jam-28th-february-2026-raspberry-pis-14th-birthday-tickets-1979660510879) in a couple of weeks, and will be armed with a pop-up banner, stickers, and cards all with the fancy improved logo - so go and say hello!
 

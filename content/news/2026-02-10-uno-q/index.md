@@ -1,13 +1,13 @@
 ---
 title: UNO Q
 date: 2026-02-10
-featured_image: "images/heart.jpg"
+featured_image: "images/heart.avif"
 draft: false
 author: andy
 tags:
 - hackwimbledon
 images:
- - "images/heart.jpg"
+ - "images/heart.avif"
 ---
 
 Last year, the venerable [Arduino](https://arduino.cc) - one of the OG Open Source maker companies of the past 20 years - was acquired by Qualcomm, and we were pretty uncertain what to expect. There's certainly been a lot of discussion about the drawbacks, and changes to the terms and conditions and such.
@@ -21,8 +21,8 @@ We did a double-take at the fact that the packaging is identical to the original
 Quick photo opp for an original UNO R3 (with the socketed Atmel chip) alongside the UNO Q...
 
 {{< gallery >}}
-![Top](images/IMG_8361-EDIT.jpg)
-![Back](images/IMG_8362-EDIT.jpg)
+![Top](images/IMG_8361-EDIT.avif)
+![Back](images/IMG_8362-EDIT.avif)
 {{< /gallery >}}
 
 The pins being directly labelled is a nice touch, and that also makes more room for components on the board itself since the silkscreen doesn't include those markings. The connectors on the back of the board are curious - we will have to learn more about those in future.
@@ -31,11 +31,11 @@ It was pretty easy to get up-and-running - we connected over USB-C, opened the U
 
 Plus, there's a cute Arduino logo animation and a [pulsing heart](https://loops.video/v/dK87rgqIfC) while it all gets setup.
 
-![Heart](images/heart.jpg)
+![Heart](images/heart.avif)
 
 After that, we decided to try some of the basic examples - for example, displaying air quality on the LED matrix, getting weather information, etc. (note, it was not foggy, just overcast).
 
-![Fog](images/IMG_8368.JPG)
+![Fog](images/IMG_8368.avif)
 
 The new model for interacting (Python code running in a container on the processor, talking to the Arduino sketch on the microcontroller) is interesting.
 

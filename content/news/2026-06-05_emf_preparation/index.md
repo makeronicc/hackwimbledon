@@ -1,13 +1,13 @@
 ---
 title: "Recent events, and EMF prep"
 date: 2026-06-05T13:29:26
-featured_image: "images/IMG_9311.JPG"
+featured_image: "images/IMG_9311.avif"
 draft: false
 author: andy
 tags:
 - hackwimbledon
 images:
-- "images/IMG_9311.JPG"
+- "images/IMG_9311.avif"
 
 ---
 

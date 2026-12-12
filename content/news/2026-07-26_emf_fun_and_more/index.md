@@ -1,13 +1,13 @@
 ---
 title: "EMF fun, and more"
 date: 2026-07-26T20:03:43+01:00
-featured_image: "images/IMG_9604_sm.JPG"
+featured_image: "images/IMG_9604_sm.avif"
 draft: false
 author: andy
 tags:
 - hackwimbledon
 images:
-- "images/IMG_9604_sm.JPG"
+- "images/IMG_9604_sm.avif"
 
 ---
 
@@ -19,7 +19,7 @@ Back in June, Andy popped up to Leicester to check out the [Retro Computer Museu
 
 The big event of the summer was, of course, [Electromagnetic Field](https://emfcamp.org) in July. HackWimbledon had a small presence at the camp, with Andy and Barry attending. We had a small village with Andy's [Forge & Craft](https://forgeandcraft.co.uk) studio. Andy also went along to a meetup for directors of the UK maker spaces. We were really sad to hear that [Richmond MakerLabs](https://www.richmondmakerlabs.uk/) is having some challenges, but have met a couple of nice folks from there lately.
 
-![IMG_9604_sm.JPG](images/IMG_9604_sm.JPG)
+![IMG_9604_sm.JPG](images/IMG_9604_sm.avif)
 
 There was way too much to see and do at EMF, as usual. We had a great time, and hopefully a few more folks became aware of HackWimbledon and what we do as a result of seeing our banner or grabbing some of our stickers.
 

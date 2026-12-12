@@ -2,6 +2,7 @@
 title: "Heading into the final meetup of 2026"
 date: 2026-12-12T12:00:00+00:00
 draft: false
+featured_image: "images/pi-tree.avif"
 author: andy
 tags:
 - hackwimbledon
@@ -10,6 +11,8 @@ tags:
 Our last meetup of 2026 is on **Sunday 20th December**, from 12:00 at [Wimbletech](https://hackwimbledon.org/meetings/). This is the final chance to catch up before the New Year. Details and sign-up are on [Luma](https://luma.com/hackwimbledon).
 
 This one is Christmas themed: bring along your festive hacks, whether they are lights, sounds, or anything else Christmassy you might be building. If you've got blinky LEDs, a musical tree or a half finished project, come and show it off or get it working with some help. There will be mince pies, too!
+
+![A Raspberry Pi powered Christmas tree](images/pi-tree.avif)
 
 ## Looking ahead to 2027
 

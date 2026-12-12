@@ -1,13 +1,13 @@
 ---
 title: "A perfect mousetrap (& Arduino Days)"
 date: 2026-03-31T20:32:06
-featured_image: "images/IMG_8620.JPG"
+featured_image: "images/IMG_8620.avif"
 draft: false
 author: andy
 tags:
 - hackwimbledon
 images:
- - "images/IMG_8620.JPG"
+ - "images/IMG_8620.avif"
 
 ---
 
@@ -18,9 +18,9 @@ It wasn't only about Arduino, though...
 <!--more-->
 
 {{< gallery >}}
-![HackWimbledon x Arduino Days](images/IMG_8621.jpg)
-![Arduino products](images/IMG_8615.jpg)
-![Museum of Arduino](images/IMG_8616.jpg)
+![HackWimbledon x Arduino Days](images/IMG_8621.avif)
+![Arduino products](images/IMG_8615.avif)
+![Museum of Arduino](images/IMG_8616.avif)
 {{< /gallery >}}
 
 We had a display of current Arduino products including the [UNO Q](https://hackwimbledon.org/news/2026-02-10-uno-q/), and we also had something of a "museum" of older Arduino boards, so that folks could explore. It was fascinating to see how far things have come since the early days of Arduino.
@@ -41,8 +41,8 @@ We also had a couple of demos. Neil had a fun project showing a self-balancing r
 Finally, Jon showed off his latest project - a humane mousetrap that was just a little bit juiced up with a Pi Pico, a very large capacitor, and a solenoid. Oh, and a laser tripwire (OK, an LED tripwire, but it was very cool).
 
 {{< gallery >}}
-![Tricked-out Mousetrap](images/IMG_8620.jpg)
-![Mega Mousetrap](images/IMG_8618.jpg)
+![Tricked-out Mousetrap](images/IMG_8620.avif)
+![Mega Mousetrap](images/IMG_8618.avif)
 {{< /gallery >}}
 
 Lots more coming up, so keep an eye on the [Luma events page](https://lu.ma/hackwimbledon) for our next meetups in April and May.
