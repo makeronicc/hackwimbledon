@@ -14,6 +14,12 @@ This one is Christmas themed: bring along your festive hacks, whether they are l
 
 ![A Raspberry Pi powered Christmas tree](images/pi-tree.avif)
 
+## Maker Advent
+
+Our friend [Les Pounder](https://bigl.es) runs a Maker Advent video series every year, and it is great fun for some festive inspiration. Take a look, we're halfway through the series already!
+
+{{< youtube-playlist list="PLPif9zJEuvU4" title="Maker Advent 2026 playlist" >}}
+
 ## Looking ahead to 2027
 
 We've added a batch of 2027 dates to our third party [events page](https://hackwimbledon.org/events/). A few highlights:
